@@ -11,9 +11,7 @@
    - Each petal corresponds to a different energetic channel (nadi) and sacred sound: vam, sham, sham, and sam.
    - The bija mantra (seed syllable) associated with the root chakra is "lam," which represents the earth element.
 
-
-![image](https://github.com/user-attachments/assets/14dd6087-78ae-4228-96cd-e4fbc181b57b)
-
+![image](https://github.com/user-attachments/assets/2ee73ca1-dc30-472c-a33c-1759a14407d5)
 
 4. **Kundalini Energy**:
    - The root chakra is the resting place of kundalini, depicted as a sleeping serpent energy.
