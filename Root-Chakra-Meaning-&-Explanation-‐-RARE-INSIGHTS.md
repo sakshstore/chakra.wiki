@@ -13,6 +13,10 @@
 
 ![image](https://github.com/user-attachments/assets/2ee73ca1-dc30-472c-a33c-1759a14407d5)
 
+![image](https://github.com/user-attachments/assets/bcfcf83b-bfca-4d8e-bf77-efb6273f4ccc)
+![image](https://github.com/user-attachments/assets/31bf3df7-3185-4ca9-aee7-42cf799c87f9)
+
+
 4. **Kundalini Energy**:
    - The root chakra is the resting place of kundalini, depicted as a sleeping serpent energy.
    - When awakened, kundalini travels upward to the crown chakra.
@@ -25,6 +29,7 @@
    - **Belly Breathing**: Deep diaphragmatic breathing to energize the root center.
    - **Yoga**: Practicing poses like Vajrasana (thunderbolt pose) to release anxiety and energize the chakras.
    - **Diet**: Consuming mung beans and rice (khichdi) to stimulate the root chakra.
+![image](https://github.com/user-attachments/assets/1679815b-d7dc-46d8-be4c-ffbd08e7c594)
 
 7. **Deities Associated with the Root Chakra**:
    - Ganesha: The remover of obstacles, associated with the root chakra and often depicted with a cobra symbolizing kundalini.
