@@ -11,7 +11,7 @@
    - Each petal corresponds to a different energetic channel (nadi) and sacred sound: vam, sham, sham, and sam.
    - The bija mantra (seed syllable) associated with the root chakra is "lam," which represents the earth element.
 
-![image](https://github.com/user-attachments/assets/2ee73ca1-dc30-472c-a33c-1759a14407d5)
+
 
 ![image](https://github.com/user-attachments/assets/bcfcf83b-bfca-4d8e-bf77-efb6273f4ccc)
 ![image](https://github.com/user-attachments/assets/31bf3df7-3185-4ca9-aee7-42cf799c87f9)
